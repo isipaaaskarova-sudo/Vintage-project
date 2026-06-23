@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lunie - Магазин винтажной одежды</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">Lunie</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="eco.html">Эко-инициативы</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <a href="cart.html" class="header-icon header-icon--cart">
+                    <img src="img/корзина.png" alt="Корзина">
+                </a>
+                <a href="favorites.html" class="header-icon header-icon--like">
+                    <img src="img/избранное.png" alt="Избранное">
+                </a>
+                <a href="profile.html" class="header-icon header-icon--user">
+                    <img src="img/профиль.png" alt="Профиль">
+                </a>
+                <a href="login.html" class="btn btn-primary">Войти</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="form-container">
+        <h1 class="form-title">Регистрация</h1>
+        <p class="form-subtitle">Создайте новый аккаунт</p>
+        <form id="registerForm">
+            <div class="form-group">
+                <label for="name">Имя</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="last_name">Фамилия</label>
+                <input type="text" id="last_name" name="last_name"
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="city">Город</label>
+                <input type="text" id="city" name="city"
+            </div>
+            <div class="form-group">
+                <label for="password">Пароль (минимум 6 символов)</label>
+                <input type="password" id="password" name="password" required minlength="6">
+            </div>
+            <div class="form-group">
+                <label for="confirm_password">Подтвердите пароль </label>
+                <input type="password" id="confirm_password" name="confirm_password" required minlength="6">
+            </div>
+            <button type="submit" class="form-btn">Зарегистрироваться</button>
+        </form>
+        <div class="form-footer">
+            <p>Уже есть аккаунт? <a href="login.html">Войти</a></p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('registerForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            
+            // Валидация
+            if (!name || !email || !password) {
+                alert('Пожалуйста, заполните все поля');
+                return;
+            }
+            
+            if (!email.includes('@')) {
+                alert('Введите корректный email');
+                return;
+            }
+            
+            if (password.length < 5) {
+                alert('Пароль должен содержать минимум 5 символов');
+                return;
+            }
+            
+            alert('Регистрация успешна!');
+            window.location.href = 'login.html';
+        });
+    </script>
+</body>
+</html>

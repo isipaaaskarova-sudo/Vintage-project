@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина - Lunie</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .cart-empty-msg {
+            text-align: center;
+            padding: 4rem 0;
+            color: #999;
+            font-size: 1.1rem;
+        }
+        .cart-empty-msg a {
+            color: var(--medium-brown);
+            font-weight: 600;
+            text-decoration: none;
+        }
+        .item-qty button {
+            transition: background .15s;
+        }
+        .item-qty button:hover {
+            background: #e0d8cc !important;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">Lunie</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="eco.html">Эко-инициативы</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <a href="cart.html" class="header-icon header-icon--cart">
+                    <img src="img/корзина.png" alt="Корзина">
+                </a>
+                <a href="favorites.html" class="header-icon header-icon--like">
+                    <img src="img/избранное.png" alt="Избранное">
+                </a>
+                <a href="profile.html" class="header-icon header-icon--user">
+                    <img src="img/профиль.png" alt="Профиль">
+                </a>
+                <a href="login.html" class="btn btn-primary">Войти</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="cart-page">
+        <h1 class="page-title">Корзина</h1>
+
+        <!-- Пустая корзина -->
+        <div id="cart-empty" class="cart-empty-msg" style="display:none;">
+            Корзина пуста. <a href="catalog.html">Перейти в каталог</a>
+        </div>
+
+        <div class="cart-content">
+            <!-- Товары (заполняется через JS) -->
+            <div class="cart-items" id="cart-items-container"></div>
+
+            <!-- Итог -->
+            <div class="cart-summary" id="cart-summary">
+                <div class="summary-row">
+                    <span class="summary-label">Способ получения</span>
+                    <span class="summary-value not-selected">не выбран</span>
+                </div>
+                <div class="summary-row">
+                    <span class="summary-label">Доставка</span>
+                    <span class="summary-value not-selected">не выбран</span>
+                </div>
+                <div class="summary-row">
+                    <span class="summary-label">Адрес получения</span>
+                    <span class="summary-value not-selected">не выбран</span>
+                </div>
+                <div class="summary-row">
+                    <span class="summary-label">Способ оплаты</span>
+                    <span class="summary-value not-selected">не выбран</span>
+                </div>
+                <div class="summary-row total">
+                    <span class="summary-label">Итого к оплате</span>
+                    <span class="summary-value" id="cart-total">0 руб</span>
+                </div>
+                <button class="checkout-btn">Оформить заказ</button>
+                <button onclick="Cart.clear(); location.reload();"
+                    style="width:100%;margin-top:8px;padding:10px;border:1px solid #ccc;
+                           background:#fff;border-radius:6px;cursor:pointer;color:#666;">
+                    Очистить корзину
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Lunie</h3>
+                <p>Магазин одежды, созданный с любовью к деталям и уважением к природе.</p>
+                <div class="social-links">
+                    <a href="https://t.me/lunie_vintage" target="_blank">
+                        <img src="img/тг.png" alt="Telegram">
+                    </a>
+                    <a href="https://instagram.com/lunie_vintage" target="_blank">
+                        <img src="img/инста.png" alt="Instagram">
+                    </a>
+                    <a href="https://vk.com/lunie_vintage" target="_blank">
+                        <img src="img/вк.png" alt="VK">
+                    </a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Покупателям</h3>
+                <p><a href="#">Как оформить заказ</a></p>
+                <p><a href="delivery.html">Доставка и возврат</a></p>
+                <p><a href="sizes.html">Размерная сетка</a></p>
+                <p><a href="reviews.html">Отзывы</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Контакты</h3>
+                <p>г. Москва, ул. Лунная, 15</p>
+                <p>+7 (495) 123-45-67</p>
+                <p>shopp@lunie.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Lunie. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="cart.js"></script>
+</body>
+</html>

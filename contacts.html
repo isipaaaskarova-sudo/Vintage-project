@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Lunie</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключение Yandex Maps API -->
+    <script src="https://api-maps.yandex.ru/2.1/?apikey=efb9b1c8-05e9-426f-9a58-98db13b60266&lang=ru_RU" type="text/javascript"></script>
+    <style>
+        #map {
+            width: 100%;
+            height: 500px;
+            margin: 2rem 0;
+            border-radius: 8px;
+        }
+        
+        .contacts-info {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        
+        .contact-item {
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--light-beige);
+        }
+        
+        .contact-item:last-child {
+            border-bottom: none;
+        }
+        
+        .contact-item h3 {
+            color: var(--dark-brown);
+            margin-bottom: 0.5rem;
+            font-family: 'Georgia', serif;
+        }
+        
+        .contact-item p {
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">Lunie</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="eco.html">Эко-инициативы</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <a href="cart.html" class="header-icon header-icon--cart">
+                    <img src="img/корзина.png" alt="Корзина">
+                </a>
+                <a href="favorites.html" class="header-icon header-icon--like">
+                    <img src="img/избранное.png" alt="Избранное">
+                </a>
+                <a href="profile.html" class="header-icon header-icon--user">
+                    <img src="img/профиль.png" alt="Профиль">
+                </a>
+                <a href="login.html" class="btn btn-primary">Войти</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="contacts-info">
+        <h1 class="section-title" style="text-align: center; margin-bottom: 2rem;">Контакты</h1>
+        
+        <div class="contact-item">
+            <h3>📍 Адрес магазина</h3>
+            <p>г. Москва, ул. Лунная, 15</p>
+            <p>Режим работы: ежедневно с 10:00 до 20:00</p>
+        </div>
+        
+        <div class="contact-item">
+            <h3>📞 Телефон</h3>
+            <p>+7 (495) 123-45-67</p>
+            <p>Звоните с 10:00 до 20:00</p>
+        </div>
+        
+        <div class="contact-item">
+            <h3>✉️ Email</h3>
+            <p>shopp@lunie.com</p>
+            <p>Отвечаем в течение 24 часов</p>
+        </div>
+        
+        <div class="contact-item">
+            <h3>🚇 Как добраться</h3>
+            <p>Ближайшее метро: Парк Культуры (5 минут пешком)</p>
+            <p>Остановка общественного транспорта: "Улица Лунная"</p>
+        </div>
+    </div>
+
+    <!-- Карта Yandex -->
+    <div id="map"></div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Lunie</h3>
+                <p>Магазин одежды, созданный с любовью к деталям и уважением к природе.</p>
+                <div class="social-links">
+                    <a href="https://t.me/lunie_vintage" target="_blank">
+                        <img src="img/тг.png" alt="Telegram">
+                    </a>
+                    <a href="https://instagram.com/lunie_vintage" target="_blank">
+                        <img src="img/инста.png" alt="Instagram">
+                    </a>
+                    <a href="https://vk.com/lunie_vintage" target="_blank">
+                        <img src="img/вк.png" alt="VK">
+                    </a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Покупателям</h3>
+                <p><a href="#">Как оформить заказ</a></p>
+                <p><a href="delivery.html">Доставка и возврат</a></p>
+                <p><a href="sizes.html">Размерная сетка</a></p>
+                <p><a href="reviews.html">Отзывы</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Контакты</h3>
+                <p>г. Москва, ул. Лунная, 15</p>
+                <p>+7 (495) 123-45-67</p>
+                <p>shopp@lunie.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Lunie. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Инициализация карты
+        ymaps.ready(init);
+        
+        function init(){
+            // Создание карты
+            var myMap = new ymaps.Map("map", {
+                center: [55.739611, 37.590492], // Координаты Москвы (ул. Лунная, 15)
+                zoom: 15,
+                controls: ['zoomControl', 'fullscreenControl']
+            });
+
+            // Создание метки
+            var myPlacemark = new ymaps.Placemark([55.739611, 37.590492], {
+                hintContent: 'Lunie - магазин винтажной одежды',
+                balloonContent: `
+                    <div style="padding: 10px;">
+                        <h3 style="margin: 0 0 10px 0; color: #3D2914;">Lunie</h3>
+                        <p style="margin: 5px 0;">📍 г. Москва, ул. Лунная, 15</p>
+                        <p style="margin: 5px 0;">📞 +7 (495) 123-45-67</p>
+                        <p style="margin: 5px 0;">🕐 Ежедневно с 10:00 до 20:00</p>
+                    </div>
+                `
+            }, {
+                // Опции метки
+                preset: 'islands#brownVintageIcon',
+                iconColor: '#3D2914'
+            });
+
+            // Добавление метки на карту
+            myMap.geoObjects.add(myPlacemark);
+
+            // Отключаем прокрутку карты колёсиком мыши (чтобы не мешала скроллу страницы)
+            myMap.behaviors.disable('scrollZoom');
+        }
+    </script>
+    <script src="cart.js"></script>
+</body>
+</html>

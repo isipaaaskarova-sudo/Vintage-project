@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет - Lunie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">Lunie</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="eco.html">Эко-инициативы</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <a href="cart.html" class="header-icon header-icon--cart">
+                    <img src="img/корзина.png" alt="Корзина">
+                </a>
+                <a href="favorites.html" class="header-icon header-icon--like">
+                    <img src="img/избранное.png" alt="Избранное">
+                </a>
+                <a href="profile.html" class="header-icon header-icon--user">
+                    <img src="img/профиль.png" alt="Профиль">
+                </a>
+                <a href="login.html" class="btn btn-primary">Войти</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="profile-page">
+        <div class="profile-container">
+            <!-- Боковое меню -->
+            <aside class="profile-sidebar">
+                <div class="profile-user-info">
+                    <div class="profile-avatar">
+                        <img src="img/ава.jpg" alt="Аватар">
+                    </div>
+                    <h3>Анна Иванова</h3>
+                    <p>anna.ivanova@email.com</p>
+                </div>
+                
+                <nav class="profile-menu">
+                    <a href="#profile-data" class="profile-menu-item active">
+                        <img src="img/профиль.png" alt="Мои данные" class="menu-icon">
+                        <span>Мои данные</span>
+                    </a>
+                    <a href="#my-orders" class="profile-menu-item">
+                        <img src="img/эко-упаковка.png" alt="Мои заказы" class="menu-icon">
+                        <span>Мои заказы</span>
+                    </a>
+                    <a href="#my-favorites" class="profile-menu-item">
+                        <img src="img/избранное.png" alt="Избранное" class="menu-icon">
+                        <span>Избранное</span>
+                    </a>
+                    <a href="#settings" class="profile-menu-item">
+                        <img src="img/настройки.png" alt="Настройки" class="menu-icon">
+                        <span>Настройки</span>
+                    </a>
+                    <a href="index.html" class="profile-menu-item logout">
+                        <img src="img/logout.png " alt="Выйти" class="menu-icon">
+                        <span>Выйти</span>
+                    </a>
+                </nav>
+            </aside>
+
+            <!-- Основной контент -->
+            <main class="profile-content">
+                <!-- Раздел: Мои данные -->
+                <section id="profile-data" class="profile-section active">
+                    <h2 class="section-title">Мои данные</h2>
+                    
+                    <form class="profile-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">Имя *</label>
+                                <input type="text" id="firstName" name="firstName" value="Анна" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Фамилия *</label>
+                                <input type="text" id="lastName" name="lastName" value="Иванова" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" value="anna.ivanova@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Телефон *</label>
+                            <input type="tel" id="phone" name="phone" value="+7 (999) 123-45-67" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="address">Адрес доставки</label>
+                            <input type="text" id="address" name="address" placeholder="г. Москва, ул. Примерная, д. 1, кв. 10">
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Сохранить изменения</button>
+                    </form>
+                </section>
+
+                <!-- Раздел: Мои заказы -->
+                <section id="my-orders" class="profile-section">
+                    <h2 class="section-title">Мои заказы</h2>
+                    
+                    <div class="orders-list">
+                        <!-- Заказ 1 -->
+                        <div class="order-card">
+                            <div class="order-header">
+                                <div class="order-info">
+                                    <span class="order-number">Заказ №1234</span>
+                                    <span class="order-date">от 15 ноября 2024</span>
+                                </div>
+                                <span class="order-status status-delivered">Доставлен</span>
+                            </div>
+                            <div class="order-items">
+                                <div class="order-item">
+                                    <img src="img/топ 8.jpg" alt="Товар">
+                                    <div class="order-item-info">
+                                        <h4>Нежно-голубой топ</h4>
+                                        <p>Размер: M</p>
+                                        <p>Количество: 1</p>
+                                    </div>
+                                    <span class="order-item-price">3 500 ₽</span>
+                                </div>
+                                <div class="order-item">
+                                    <img src="img/сумка 5.jpg" alt="Товар">
+                                    <div class="order-item-info">
+                                        <h4>Сиреневая сумочка от Louis Vuitton</h4>
+                                        <p>Размер: S</p>
+                                        <p>Количество: 1</p>
+                                    </div>
+                                    <span class="order-item-price">4 200 ₽</span>
+                                </div>
+                            </div>
+                            <div class="order-footer">
+                                <span class="order-total">Итого: 7 700 ₽</span>
+                                <button class="btn btn-secondary">Повторить заказ</button>
+                            </div>
+                        </div>
+
+                        <!-- Заказ 2 -->
+                        <div class="order-card">
+                            <div class="order-header">
+                                <div class="order-info">
+                                    <span class="order-number">Заказ №1567</span>
+                                    <span class="order-date">от 20 ноября 2024</span>
+                                </div>
+                                <span class="order-status status-shipping">В пути</span>
+                            </div>
+                            <div class="order-items">
+                                <div class="order-item">
+                                    <img src="img/кофта 5.jpg" alt="Товар">
+                                    <div class="order-item-info">
+                                        <h4>Кружевная кофта</h4>
+                                        <p>Размер: L</p>
+                                        <p>Количество: 1</p>
+                                    </div>
+                                    <span class="order-item-price">6 800 ₽</span>
+                                </div>
+                            </div>
+                            <div class="order-footer">
+                                <span class="order-total">Итого: 6 800 ₽</span>
+                                <button class="btn btn-secondary">Отследить доставку</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Раздел: Избранное -->
+                <section id="my-favorites" class="profile-section">
+                    <h2 class="section-title">Избранное</h2>
+                    
+                    <div class="favorites-grid">
+                        <div class="favorite-card">
+                            <div class="favorite-image-wrapper">
+                                <img src="img/топ 1.jpg" alt="Винтажный топ">
+                                <button class="remove-favorite-btn">×</button>
+                            </div>
+                            <div class="favorite-info">
+                                <h4>Винтажный топ с завязками</h4>
+                                <p class="price">2 300 ₽</p>
+                                <button class="btn btn-primary btn-small">В корзину</button>
+                            </div>
+                        </div>
+
+                        <div class="favorite-card">
+                            <div class="favorite-image-wrapper">
+                                <img src="img/кофта 3.jpg" alt="Блузка">
+                                <button class="remove-favorite-btn">×</button>
+                            </div>
+                            <div class="favorite-info">
+                                <h4>Блузка с кружевом</h4>
+                                <p class="price">1 500 ₽</p>
+                                <button class="btn btn-primary btn-small">В корзину</button>
+                            </div>
+                        </div>
+
+                        <div class="favorite-card">
+                            <div class="favorite-image-wrapper">
+                                <img src="img/топ 6.jpg" alt="Корсет">
+                                <button class="remove-favorite-btn">×</button>
+                            </div>
+                            <div class="favorite-info">
+                                <h4>Корсетный топ с цветочным принтом</h4>
+                                <p class="price">6 000 ₽</p>
+                                <button class="btn btn-primary btn-small">В корзину</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Раздел: Настройки -->
+                <section id="settings" class="profile-section">
+                    <h2 class="section-title">Настройки</h2>
+                    
+                    <form class="profile-form">
+                        <div class="form-group">
+                            <label for="currentPassword">Текущий пароль</label>
+                            <input type="password" id="currentPassword" name="currentPassword">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="newPassword">Новый пароль</label>
+                            <input type="password" id="newPassword" name="newPassword" minlength="5">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="confirmPassword">Подтвердите новый пароль</label>
+                            <input type="password" id="confirmPassword" name="confirmPassword" minlength="5">
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Изменить пароль</button>
+                    </form>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Lunie</h3>
+                <p>Магазин одежды, созданный с любовью к деталям и уважением к природе.</p>
+                <div class="social-links">
+                    <a href="https://t.me/lunie_vintage" target="_blank">
+                        <img src="img/тг.png" alt="Telegram">
+                    </a>
+                    <a href="https://instagram.com/lunie_vintage" target="_blank">
+                        <img src="img/инста.png" alt="Instagram">
+                    </a>
+                    <a href="https://vk.com/lunie_vintage" target="_blank">
+                        <img src="img/вк.png" alt="VK">
+                    </a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Покупателям</h3>
+                <p><a href="#">Как оформить заказ</a></p>
+                <p><a href="delivery.html">Доставка и возврат</a></p>
+                <p><a href="sizes.html">Размерная сетка</a></p>
+                <p><a href="reviews.html">Отзывы</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Контакты</h3>
+                <p>г. Москва, ул. Лунная, 15</p>
+                <p>+7 (495) 123-45-67</p>
+                <p>shopp@lunie.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Lunie. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Переключение между разделами личного кабинета
+        document.querySelectorAll('.profile-menu-item').forEach(item => {
+            item.addEventListener('click', function(e) {
+                if (!this.classList.contains('logout')) {
+                    e.preventDefault();
+                    
+                    // Убираем active со всех пунктов меню и секций
+                    document.querySelectorAll('.profile-menu-item').forEach(i => i.classList.remove('active'));
+                    document.querySelectorAll('.profile-section').forEach(s => s.classList.remove('active'));
+                    
+                    // Добавляем active текущему пункту
+                    this.classList.add('active');
+                    
+                    // Показываем соответствующую секцию
+                    const targetId = this.getAttribute('href').substring(1);
+                    document.getElementById(targetId).classList.add('active');
+                }
+            });
+        });
+
+        // Удаление из избранного
+        document.querySelectorAll('.remove-favorite-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                if (confirm('Удалить товар из избранного?')) {
+                    this.closest('.favorite-card').remove();
+                }
+            });
+        });
+    </script>
+</body>
+</html>

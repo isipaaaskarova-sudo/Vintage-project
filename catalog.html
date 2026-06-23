@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lunie - Магазин винтажной одежды</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">Lunie</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="eco.html">Эко-инициативы</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <a href="cart.html" class="header-icon header-icon--cart">
+                    <img src="img/корзина.png" alt="Корзина">
+                </a>
+                <a href="favorites.html" class="header-icon header-icon--like">
+                    <img src="img/избранное.png" alt="Избранное">
+                </a>
+                <a href="profile.html" class="header-icon header-icon--user">
+                    <img src="img/профиль.png" alt="Профиль">
+                </a>
+                <a href="login.html" class="btn btn-primary">Войти</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="catalog-overview">
+        <h1 class="page-title">Каталог</h1>
+        
+        <div class="categories-grid">
+            
+            <!-- Категория 1: Футболки -->
+            <a href="catalog-tshirts.html" class="category-card">
+                <img src="img/топ 6.jpg" alt="Топы" class="category-image">
+                <div class="category-info">
+                    <h3 class="category-name">Топы</h3>
+                    <p class="category-count">Винтажные футболки и топы</p>
+                </div>
+            </a>
+
+            <!-- Категория 2: Кофты -->
+            <a href="catalog-tops.html" class="category-card">
+                <img src="img/кофта 2.jpg" alt="Кофты" class="category-image">
+                <div class="category-info">
+                    <h3 class="category-name">Кофты</h3>
+                    <p class="category-count">Элегантные блузки и кардиганы</p>
+                </div>
+            </a>
+
+            <!-- Категория 3: Юбки -->
+            <a href="catalog-skirts.html" class="category-card">
+                <img src="img/юбка 14.jpg" alt="Юбки" class="category-image">
+                <div class="category-info">
+                    <h3 class="category-name">Юбки</h3>
+                    <p class="category-count">Элегантные юбки всех фасонов</p>
+                </div>
+            </a>
+
+            <!-- Категория 4: Сумки -->
+            <a href="catalog-bags.html" class="category-card">
+                <img src="img/сумка 2.jpg" alt="Сумки" class="category-image">
+                <div class="category-info">
+                    <h3 class="category-name">Сумки</h3>
+                    <p class="category-count">Уникальные винтажные аксессуары</p>
+                </div>
+            </a>
+
+        </div>
+    </div>
+
+    <!-- Футер -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Lunie</h3>
+                <p>Магазин одежды, созданный с любовью к деталям и уважением к природе.</p>
+                <div class="social-links">
+                    <a href="https://t.me/lunie_vintage" target="_blank">
+                        <img src="img/тг.png" alt="Telegram">
+                    </a>
+                    <a href="https://instagram.com/lunie_vintage" target="_blank">
+                        <img src="img/инста.png" alt="Instagram">
+                    </a>
+                    <a href="https://vk.com/lunie_vintage" target="_blank">
+                        <img src="img/вк.png" alt="VK">
+                    </a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Покупателям</h3>
+                <p><a href="#">Как оформить заказ</a></p>
+                <p><a href="delivery.html">Доставка и возврат</a></p>
+                <p><a href="sizes.html">Размерная сетка</a></p>
+                <p><a href="reviews.html">Отзывы</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Контакты</h3>
+                <p>г. Москва, ул. Лунная, 15</p>
+                <p>+7 (495) 123-45-67</p>
+                <p>shopp@lunie.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Lunie. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="cart.js"></script>
+</body>
+</html>
